@@ -1,0 +1,22 @@
+{
+  "name": "auto-close-garage",
+  "version": "1.0.0",
+  "description": "Automatic garage door closer using MyQ API and Supabase",
+  "main": "discover-myq-door.js",
+  "scripts": {
+    "discover": "node discover-myq-door.js",
+    "test-myq": "node test-myq-connection.js"
+  },
+  "keywords": [
+    "myq",
+    "garage",
+    "supabase",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@hjdhjd/myq": "^7.6.0",
+    "dotenv": "^16.4.5"
+  }
+}
